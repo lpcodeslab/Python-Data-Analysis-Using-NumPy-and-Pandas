@@ -109,6 +109,8 @@ print(temperatures[1, -2:])
 - Data manipulation
 - CGPA calculation
 
+# code
+
   import pandas as pd
 
 # 1. Creating Pandas Series
@@ -171,6 +173,7 @@ print(cgpa)
 - Grouping and aggregation
 - Adding, updating, and deleting data
 
+# code 
 
 import pandas as pd
 
