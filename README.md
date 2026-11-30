@@ -17,7 +17,7 @@ This repository demonstrates data analysis and manipulation using Python, NumPy,
 
 # Topics Covered
 
-# NumPy
+# I. NumPy
 - 1D and 2D arrays
 - Array properties and operations
 - Temperature conversion
@@ -101,7 +101,7 @@ print(temperatures[0, -2:])
 print("\nWeek 2 Weekend:")
 print(temperatures[1, -2:])
 
-# Pandas Series
+# II. Pandas Series
 - Series creation
 - Custom indexing
 - loc and iloc
@@ -164,7 +164,7 @@ print("\nCGPA:")
 print(cgpa)
 
 
-# Pandas DataFrame
+# III. Pandas DataFrame
 - DataFrame creation
 - Data exploration
 - Column selection
