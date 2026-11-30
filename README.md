@@ -66,6 +66,7 @@ print(temperatures_w1[-2:])
 
 # Middle three days
 print("\nMiddle Three Days:")
+
 print(temperatures_w1[2:5])
 
 
